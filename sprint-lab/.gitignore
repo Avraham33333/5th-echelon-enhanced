@@ -1,0 +1,8 @@
+/build/
+/lib/
+*.zip
+*.asi
+*.exe
+*.dll
+*.pdb
+*.obj
